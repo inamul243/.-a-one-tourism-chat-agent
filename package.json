@@ -1,0 +1,19 @@
+{
+  "name": "claude-chat-agent",
+  "version": "1.0.0",
+  "description": "A simple Node.js + Express chat agent powered by the Anthropic API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "dotenv": "latest",
+    "express": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  },
+  "license": "MIT"
+}
